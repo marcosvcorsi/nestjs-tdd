@@ -1,75 +1,175 @@
 <p align="center">
-  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo_text.svg" width="320" alt="Nest Logo" /></a>
+  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo_text.svg" width="320" alt="NestJS TDD Logo" /></a>
 </p>
 
-[travis-image]: https://api.travis-ci.org/nestjs/nest.svg?branch=master
-[travis-url]: https://travis-ci.org/nestjs/nest
-[linux-image]: https://img.shields.io/travis/nestjs/nest/master.svg?label=linux
-[linux-url]: https://travis-ci.org/nestjs/nest
-  
-  <p align="center">A progressive <a href="http://nodejs.org" target="blank">Node.js</a> framework for building efficient and scalable server-side applications, heavily inspired by <a href="https://angular.io" target="blank">Angular</a>.</p>
-    <p align="center">
-<a href="https://www.npmjs.com/~nestjscore"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
-<a href="https://www.npmjs.com/~nestjscore"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
-<a href="https://www.npmjs.com/~nestjscore"><img src="https://img.shields.io/npm/dm/@nestjs/core.svg" alt="NPM Downloads" /></a>
-<a href="https://travis-ci.org/nestjs/nest"><img src="https://api.travis-ci.org/nestjs/nest.svg?branch=master" alt="Travis" /></a>
-<a href="https://travis-ci.org/nestjs/nest"><img src="https://img.shields.io/travis/nestjs/nest/master.svg?label=linux" alt="Linux" /></a>
-<a href="https://coveralls.io/github/nestjs/nest?branch=master"><img src="https://coveralls.io/repos/github/nestjs/nest/badge.svg?branch=master#5" alt="Coverage" /></a>
-<a href="https://gitter.im/nestjs/nestjs?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=body_badge"><img src="https://badges.gitter.im/nestjs/nestjs.svg" alt="Gitter" /></a>
-<a href="https://opencollective.com/nest#backer"><img src="https://opencollective.com/nest/backers/badge.svg" alt="Backers on Open Collective" /></a>
-<a href="https://opencollective.com/nest#sponsor"><img src="https://opencollective.com/nest/sponsors/badge.svg" alt="Sponsors on Open Collective" /></a>
-  <a href="https://paypal.me/kamilmysliwiec"><img src="https://img.shields.io/badge/Donate-PayPal-dc3d53.svg"/></a>
-  <a href="https://twitter.com/nestframework"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow"></a>
+<p align="center">A NestJS API built with Test-Driven Development (TDD)</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/~nestjscore"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
+  <a href="https://www.npmjs.com/~nestjscore"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
+  <a href="https://github.com/marcosvcorsi/nestjs-tdd/stargazers"><img src="https://img.shields.io/github/stars/marcosvcorsi/nestjs-tdd" alt="GitHub stars" /></a>
 </p>
-  <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
-  [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
 
-## Description
+## 📋 About
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+This is a **NestJS starter project** that demonstrates best practices for building scalable server-side applications using **Test-Driven Development (TDD)** methodology. It integrates TypeORM for database management, PostgreSQL for data storage, and Jest for comprehensive testing.
 
-## Installation
+## ✨ Features
+
+- **TDD Approach**: Full test coverage with unit and e2e tests
+- **TypeORM Integration**: Database abstraction with PostgreSQL
+- **Swagger Documentation**: Auto-generated API documentation
+- **Clean Architecture**: Modular and maintainable code structure
+- **Husky & Lint-staged**: Pre-commit hooks for code quality
+- **Environment Configuration**: Configured via `@nestjs/config`
+- **Commitlint**: Conventional commits enforcement
+
+## 🛠️ Tech Stack
+
+- **Framework**: NestJS (v7)
+- **Language**: TypeScript
+- **Database**: PostgreSQL
+- **ORM**: TypeORM
+- **Testing**: Jest, Supertest
+- **Documentation**: Swagger
+- **Code Quality**: ESLint, Prettier, Husky
+- **CI/CD**: Travis CI
+
+## 📦 Installation
 
 ```bash
-$ npm install
+# Clone the repository
+git clone https://github.com/marcosvcorsi/nestjs-tdd.git
+cd nestjs-tdd
+
+# Install dependencies
+npm install
+
+# Set up environment variables
+cp .env.example .env
+# Edit .env with your configuration
 ```
 
-## Running the app
+## 🚀 Running the Application
 
 ```bash
-# development
-$ npm run start
+# Development mode with hot reload
+npm run start:dev
 
-# watch mode
-$ npm run start:dev
+# Debug mode
+npm run start:debug
 
-# production mode
-$ npm run start:prod
+# Production mode
+npm run build
+npm run start:prod
 ```
 
-## Test
+## 🧪 Testing
 
 ```bash
-# unit tests
-$ npm run test
+# Run all tests
+npm run test
 
-# e2e tests
-$ npm run test:e2e
+# Run tests in watch mode
+npm run test:watch
 
-# test coverage
-$ npm run test:cov
+# Run tests with coverage
+npm run test:cov
+
+# Run end-to-end tests
+npm run test:e2e
+
+# Run tests for staged files (git hook)
+npm run test:staged
+
+# CI test suite (coverage + e2e)
+npm run test:ci
 ```
 
-## Support
+## 📚 API Documentation
 
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
+Once the application is running, access the Swagger documentation at:
 
-## Stay in touch
+```
+http://localhost:3000/api
+```
 
-- Author - [Kamil Myśliwiec](https://kamilmysliwiec.com)
-- Website - [https://nestjs.com](https://nestjs.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
+## 🗄️ Database Setup
 
-## License
+```bash
+# Using TypeORM CLI
+npm run typeorm migration:generate -n MigrationName
+npm run typeorm migration:run
+npm run typeorm migration:revert
+```
 
-  Nest is [MIT licensed](LICENSE).
+## 📝 Code Quality
+
+```bash
+# Run linter
+npm run lint
+
+# Fix linting issues
+npm run format
+```
+
+## 🔧 Environment Variables
+
+Create a `.env` file based on `.env.example`:
+
+```env
+# Database
+DB_HOST=localhost
+DB_PORT=5432
+DB_USERNAME=your_username
+DB_PASSWORD=your_password
+DB_DATABASE=nestjs_tdd
+
+# Application
+PORT=3000
+NODE_ENV=development
+```
+
+## 🏗️ Project Structure
+
+```
+src/
+├── main.ts              # Application entry point
+├── app.module.ts        # Root module
+├── common/              # Shared utilities and decorators
+├── modules/             # Feature modules
+│   ├── users/           # Example module
+│   │   ├── dto/         # Data Transfer Objects
+│   │   ├── entities/    # TypeORM entities
+│   │   └── services/    # Business logic
+│   └── ...
+test/                    # Test files
+└── ...
+```
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'feat: add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is proprietary and unlicensed.
+
+## 🙏 Acknowledgments
+
+- Built with [NestJS](https://nestjs.com/)
+- Inspired by [Kamil Myśliwiec](https://kamilmysliwiec.com/)'s work
+
+## 👤 Author
+
+**Marcos Vinicius Corsi**
+
+- GitHub: [@marcosvcorsi](https://github.com/marcosvcorsi)
+
+## 🌟 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=marcosvcorsi/nestjs-tdd&type=Date)](https://star-history.com/#marcosvcorsi/nestjs-tdd&Date)
